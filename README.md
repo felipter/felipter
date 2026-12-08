@@ -1,4 +1,4 @@
-# Felipe Augusto Cortez Muniz da Silva
+# Felipe Muniz
 
 **Data Scientist | Machine Learning Engineer**
 
