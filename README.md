@@ -1,85 +1,52 @@
-<div align="center">
+# Felipe Augusto Cortez Muniz da Silva
 
-# Hi, I'm Felipe Muniz 👋
+**Data Scientist | Machine Learning Engineer**
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Data+Scientist+%7C+ML+Engineer;Computer+Vision+%2B+LLMs+%2F+VLMs;End-to-end+ML%2C+from+EDA+to+production;Building+AI+that+actually+ships)](https://git.io/typing-svg)
-
-**Data Scientist & ML Engineer @ Itaú Unibanco** · Natal, Brazil 🇧🇷 · Open to Remote & Relocation
+Natal, Brazil · Open to Remote & Relocation
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/facms/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:facms15@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=github&logoColor=white)](https://felipter.github.io)
 
-</div>
+---
+
+## Professional Summary
+
+Data Scientist and Machine Learning Engineer with 7+ years of experience in R&D, computer vision and enterprise analytics across telecommunications and financial services. I build end-to-end machine learning systems, from exploratory analysis to production deployment, with expertise in Deep Learning, LLMs and scalable cloud infrastructure (AWS / GCP).
+
+Currently a Data Scientist & Researcher at **Itaú Unibanco**, working with data pipelines, predictive modelling and LLM-powered assistants for enterprise analytics. Previously at **Grupo Interjato**, where I founded the company's AI division and worked on **EMBRAPII** and **CNPq** projects for Smart Cities using AI systems, LLMs and VLMs, with real-time computer vision.
+
+## Core Expertise
+
+- **Computer Vision:** Real-time object detection, traffic and behaviour analysis on RTSP/CCTV streams. YOLO, OpenCV, PyTorch. License-plate reading, event analysis and predictive monitoring.
+- **Generative AI:** Autonomous agents with VLMs and LLMs (Hugging Face, RAG). LLM/NLP conversational assistants for data querying and automated reporting.
+- **Data Engineering & MLOps:** End-to-end pipelines (ETL, multi-source integration, analytical modelling), REST APIs and the full model lifecycle, from training to production inference. Docker, Kubernetes, MLflow, CI/CD.
 
 ---
 
-## 👨‍💻 About me
+## Professional Experience
 
-Data Scientist and ML Engineer with **7+ years** spanning R&D, computer vision and enterprise analytics in telecommunications and financial services. I build end-to-end ML pipelines — from exploratory analysis to production deployment — with deep expertise in Deep Learning, LLMs and scalable cloud infrastructure (AWS / GCP).
-
-Currently at **Itaú Unibanco**, working with data pipelines, predictive modelling and LLM-powered assistants for enterprise analytics — Python, SQL, cloud and MLOps, end to end.
-
-Before that, at **Grupo Interjato**, I founded the company's AI division and worked on **EMBRAPII** and **CNPq** projects for Smart Cities using AI systems, LLMs and VLMs, with real-time computer vision.
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### 👁️ Computer Vision
-Real-time object detection, traffic & behaviour analysis on RTSP/CCTV streams with **YOLO, OpenCV, PyTorch**. License-plate reading, event analysis and predictive monitoring.
-
-</td>
-<td width="33%" valign="top">
-
-### 🤖 Generative AI
-Autonomous agents with **VLMs & LLMs (Hugging Face, RAG)**, LLM/NLP conversational assistants for data querying and automated reporting.
-
-</td>
-<td width="33%" valign="top">
-
-### 📊 Data & MLOps
-End-to-end pipelines (ETL, multi-source integration, analytical modelling), REST APIs and full model lifecycle — training to production inference — with **Docker, Kubernetes, MLflow, CI/CD**.
-
-</td>
-</tr>
-</table>
-
-### ✨ Highlights
-
-| | |
-|---|---|
-| **7+ years** | in Data Science, ML & R&D |
-| **+20%** | client contract renewal after automating video analysis at Interjato |
-| **EMBRAPII + CNPq** | projects for Smart Cities using AI systems, LLMs and VLMs |
-| **4 languages** | Portuguese (native) · English (C1) · French (DELF B2) · Spanish (intermediate) |
-| **1 IEEE paper** | *"An IoT Gateway for Modbus and MQTT Integration"* — SBMO/IEEE MTT-S IMOC, Aveiro, Portugal, 2023 |
-
----
-
-## 💼 Experience
-
-**🏦 Data Scientist & Researcher — Itaú Unibanco** · *Aug 2026 — Present*
+### Data Scientist & Researcher — Itaú Unibanco · Aug 2026 — Present
 - End-to-end data pipelines (ETL, multi-source integration, analytical modelling) in Python and SQL
-- Predictive models & EDA to detect patterns, surface anomalies and identify correlations
+- Predictive models and exploratory data analysis to detect patterns, surface anomalies and identify correlations
 - LLM/NLP assistants for intelligent data querying and automated reporting
 
-**🏙️ Data Scientist — Grupo Interjato** · *Jan 2024 — Aug 2026*
-- Computer Vision for Smart Cities (YOLO, OpenCV, PyTorch) on real-time video streams — object detection, traffic analysis, human behaviour patterns
-- Autonomous AI agents with VLMs/LLMs (Hugging Face, RAG); REST APIs + MLOps pipelines (Docker, CI/CD, MLflow)
+### Data Scientist — Grupo Interjato · Jan 2024 — Aug 2026
+- Computer Vision for Smart Cities (YOLO, OpenCV, PyTorch) on real-time video streams: object detection, traffic analysis and human behaviour patterns
+- Autonomous AI agents with VLMs and LLMs (Hugging Face, RAG); REST APIs and MLOps pipelines (Docker, CI/CD, MLflow)
 - Founded the AI division; EMBRAPII and CNPq projects for Smart Cities using AI systems, LLMs and VLMs
 
-**📈 Data & Project Analyst — Grupo Interjato** · *Jun 2023 — Jan 2024*
-- EDA on video-monitoring data and decision-support reports
-- Automated video analysis workflows — **+20% contract renewal rate**
+### Data & Project Analyst — Grupo Interjato · Jun 2023 — Jan 2024
+- Exploratory data analysis on video-monitoring data and decision-support reports
+- Automated video analysis workflows, increasing client contract renewal by 20%
 
-**🔬 Telecommunications Researcher — UFRN** · *Jun 2017 — Jun 2023*
+### Telecommunications Researcher — UFRN · Jun 2017 — Jun 2023
 - Applied research in time-series analysis, network traffic modelling and industrial IoT (Modbus, MQTT)
-- Co-author of peer-reviewed IEEE publication (IMOC 2023, Aveiro, Portugal)
+- Co-author of a peer-reviewed IEEE publication, SBMO/IEEE MTT-S IMOC 2023, Aveiro, Portugal
 
 ---
 
-## 🛠️ Tech Stack
+## Technical Skills
 
 **Languages & Databases**
 <div>
@@ -91,7 +58,7 @@ End-to-end pipelines (ETL, multi-source integration, analytical modelling), REST
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
 </div>
 
-**AI / ML / Deep Learning**
+**AI / Machine Learning / Deep Learning**
 <div>
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
@@ -119,7 +86,7 @@ End-to-end pipelines (ETL, multi-source integration, analytical modelling), REST
 
 ---
 
-## 🚀 Featured Projects
+## Selected Projects
 
 <div>
   <a href="https://github.com/felipter/WC26Prediction">
@@ -130,15 +97,15 @@ End-to-end pipelines (ETL, multi-source integration, analytical modelling), REST
   </a>
 </div>
 
-- **⚽ [WC26Prediction](https://github.com/felipter/WC26Prediction)** — World Cup 2026 match prediction system combining Logistic Regression, XGBoost and Decision Trees, with web-scraped squad data.
-- **🔢 [leitura-de-placas](https://github.com/felipter/leitura-de-placas)** — License-plate reading with computer vision.
-- **📡 [calcTputNR](https://github.com/felipter/calcTputNR)** — Peak throughput calculator for 5G NR systems, from my telecom research at UFRN.
+- **WC26Prediction** — World Cup 2026 match prediction system combining Logistic Regression, XGBoost and Decision Trees, with web-scraped squad data.
+- **leitura-de-placas** — License-plate reading with computer vision.
+- **calcTputNR** — Peak throughput calculator for 5G NR systems, from telecom research at UFRN.
 
-> Most of my Interjato / Itaú work is proprietary — the projects above are the public ones. Happy to walk through the private work in an interview.
+Most work at Itaú Unibanco and Grupo Interjato is proprietary and not published here.
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Statistics
 
 <div>
   <a href="https://github.com/felipter">
@@ -149,28 +116,23 @@ End-to-end pipelines (ETL, multi-source integration, analytical modelling), REST
   </a>
 </div>
 
-<div>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=felipter&theme=tokyonight" alt="GitHub Streak" />
-</div>
+---
+
+## Education
+
+- **B.Eng. Telecommunications Engineering** — Federal University of Rio Grande do Norte (UFRN), 2023
+- **B.Sc. Science and Technology** — Federal University of Rio Grande do Norte (UFRN), 2021
+- **Publication:** Muniz da Silva, F.A.C. et al. *"An IoT Gateway for Modbus and MQTT Integration."* SBMO/IEEE MTT-S International Microwave & Optoelectronics Conference (IMOC), Aveiro, Portugal, 2023.
+
+## Languages
+
+Portuguese (native) · English (C1, fluent) · French (fluent, DELF B2) · Spanish (intermediate)
 
 ---
 
-## 🎓 Education & Languages
-
-**🎓 B.Eng. Telecommunications Engineering** — UFRN, 2023
-**🎓 B.Sc. Science and Technology** — UFRN, 2021
-
-**🌍 Languages:** 🇧🇷 Portuguese (native) · 🇬🇧 English (C1, fluent) · 🇫🇷 French (fluent, DELF B2) · 🇪🇸 Spanish (intermediate)
-
----
-
-<div align="center">
-
-### 🤝 Let's connect!
+## Contact
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/facms/)
 [![Gmail](https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:facms15@gmail.com)
 
-*Open to Data Scientist / ML Engineer roles — remote or relocation.*
-
-</div>
+Open to Data Scientist / Machine Learning Engineer opportunities — remote or relocation.
