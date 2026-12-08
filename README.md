@@ -18,22 +18,22 @@
 
 Data Scientist and ML Engineer with **7+ years** spanning R&D, computer vision and enterprise analytics in telecommunications and financial services. I build end-to-end ML pipelines — from exploratory analysis to production deployment — with deep expertise in Deep Learning, LLMs and scalable cloud infrastructure (AWS / GCP).
 
-Currently at **Itaú Unibanco**, I work on corporate governance analytics for a **700-person business unit**: consolidating KPIs, OKRs, costs, complaints and operational risks into one platform, plus predictive models and an LLM-powered assistant for intelligent data querying and executive reporting.
+Currently at **Itaú Unibanco**, working with data pipelines, predictive modelling and LLM-powered assistants for enterprise analytics — Python, SQL, cloud and MLOps, end to end.
 
-Before that, at **Grupo Interjato**, I founded the company's AI division — securing funding through a competitive federal R&D grant (**EMBRAPII**) and a national research council (**CNPq**) grant — and shipped real-time computer vision systems for Smart Cities.
+Before that, at **Grupo Interjato**, I founded the company's AI division and worked on **EMBRAPII** and **CNPq** projects for Smart Cities using AI systems, LLMs and VLMs, with real-time computer vision.
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
 ### 👁️ Computer Vision
-Real-time object detection, traffic & behaviour analysis on RTSP/CCTV streams with **YOLO, OpenCV, PyTorch**. License-plate reading, event analysis and predictive monitoring for city clients.
+Real-time object detection, traffic & behaviour analysis on RTSP/CCTV streams with **YOLO, OpenCV, PyTorch**. License-plate reading, event analysis and predictive monitoring.
 
 </td>
 <td width="33%" valign="top">
 
 ### 🤖 Generative AI
-Autonomous agents with **VLMs & LLMs (Hugging Face, RAG)**, LLM/NLP conversational assistants for data querying and automated executive reporting.
+Autonomous agents with **VLMs & LLMs (Hugging Face, RAG)**, LLM/NLP conversational assistants for data querying and automated reporting.
 
 </td>
 <td width="33%" valign="top">
@@ -50,9 +50,8 @@ End-to-end pipelines (ETL, multi-source integration, analytical modelling), REST
 | | |
 |---|---|
 | **7+ years** | in Data Science, ML & R&D |
-| **700-person BU** | served by the governance platform I built at Itaú |
 | **+20%** | client contract renewal after automating video analysis at Interjato |
-| **2 grants** | EMBRAPII + CNPq funding secured for the AI division I founded |
+| **EMBRAPII + CNPq** | projects for Smart Cities using AI systems, LLMs and VLMs |
 | **4 languages** | Portuguese (native) · English (C1) · French (DELF B2) · Spanish (intermediate) |
 | **1 IEEE paper** | *"An IoT Gateway for Modbus and MQTT Integration"* — SBMO/IEEE MTT-S IMOC, Aveiro, Portugal, 2023 |
 
@@ -61,17 +60,17 @@ End-to-end pipelines (ETL, multi-source integration, analytical modelling), REST
 ## 💼 Experience
 
 **🏦 Data Scientist & Researcher — Itaú Unibanco** · *Aug 2026 — Present*
-- End-to-end data pipeline (ETL, multi-source integration, analytical modelling) unifying KPIs, OKRs, costs, complaints & operational risks into a corporate governance platform
-- Predictive models & EDA (Python, SQL) to detect patterns, surface anomalies and identify cross-indicator correlations for senior leadership
-- Prototyped an LLM/NLP conversational assistant for intelligent data querying and automated executive reporting
+- End-to-end data pipelines (ETL, multi-source integration, analytical modelling) in Python and SQL
+- Predictive models & EDA to detect patterns, surface anomalies and identify correlations
+- LLM/NLP assistants for intelligent data querying and automated reporting
 
 **🏙️ Data Scientist — Grupo Interjato** · *Jan 2024 — Aug 2026*
-- Led Computer Vision for Smart Cities (YOLO, OpenCV, PyTorch) on real-time video streams — object detection, traffic analysis, human behaviour patterns
-- Architected autonomous AI agents with VLMs/LLMs (Hugging Face, RAG); REST APIs + MLOps pipelines (Docker, CI/CD, MLflow)
-- Founded the AI division; secured EMBRAPII + CNPq funding
+- Computer Vision for Smart Cities (YOLO, OpenCV, PyTorch) on real-time video streams — object detection, traffic analysis, human behaviour patterns
+- Autonomous AI agents with VLMs/LLMs (Hugging Face, RAG); REST APIs + MLOps pipelines (Docker, CI/CD, MLflow)
+- Founded the AI division; EMBRAPII and CNPq projects for Smart Cities using AI systems, LLMs and VLMs
 
 **📈 Data & Project Analyst — Grupo Interjato** · *Jun 2023 — Jan 2024*
-- EDA on video-monitoring data to define KPIs and executive decision-support reports
+- EDA on video-monitoring data and decision-support reports
 - Automated video analysis workflows — **+20% contract renewal rate**
 
 **🔬 Telecommunications Researcher — UFRN** · *Jun 2017 — Jun 2023*
